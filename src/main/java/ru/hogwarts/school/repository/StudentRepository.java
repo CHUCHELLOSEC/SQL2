@@ -1,5 +1,5 @@
 package ru.hogwarts.school.repository;
-
+//test
 import org.springframework.data.jpa.repository.JpaRepository;
 import ru.hogwarts.school.model.Student;
 import java.util.List;

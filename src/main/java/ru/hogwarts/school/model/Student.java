@@ -1,5 +1,5 @@
 package ru.hogwarts.school.model;
-
+//test
 import jakarta.persistence.*;
 
 @Entity
